@@ -1,5 +1,5 @@
 Tell me thanks. 😊
-<p><a href="https://www.buymeacoffee.com/gh0stck29u"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a></p>
+<p><a href="https://github.com/sponsors/Gh0StCK"><kbd>♥ Sponsor on GitHub</kbd></a></p>
 
 This Blender addon automatically applies scale to objects after resizing and confirming with the left mouse button.
 
