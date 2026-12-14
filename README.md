@@ -1,5 +1,5 @@
 Tell me thanks. 😊
-<p><a href="https://github.com/sponsors/Gh0StCK"><kbd>♥ Sponsor on GitHub</kbd></a></p>
+<p><a href="https://github.com/sponsors/Gh0StCK"><strong>♥ Sponsor on GitHub</strong></a></p>
 
 This Blender addon automatically applies scale to objects after resizing and confirming with the left mouse button.
 
