@@ -7,7 +7,7 @@ This Blender addon automatically applies scale to objects after resizing and con
 ✔ Automatically applies scale after transformation.  
 ✔ Works in real-time (modal operator).  
 ✔ Toggle option available via a checkbox in the FastTools sidebar panel.  
-✔ Preserves the original selection after applying the scale.  
+✔ Restores the selection even when Blender rejects the scale operation.  
 
 ### How It Works:
 - The addon is enabled by default when Blender starts.  
@@ -26,3 +26,13 @@ This addon is especially useful for modeling workflows, eliminating the need to 
 Update 11.04.2026
 
 -Minor fixes to the logic.
+
+## Installation from source (1.6.2)
+
+Use Blender 4.3.2 or newer for the extension package. From the repository root, build the ZIP with `blender --command extension build`. The archive must contain `blender_manifest.toml` and `__init__.py` at its root. Choose **Install from Disk** in Blender's preferences. Disable the legacy copy before enabling the extension.
+
+## License
+
+[GNU GPL v3.0 or later](https://www.gnu.org/licenses/gpl-3.0.html) (`GPL-3.0-or-later`).
+
+Check the version inside the package before installing. [Release archives](https://github.com/Gh0StCK/AutoApplyScale/releases) may contain an earlier version than this branch.

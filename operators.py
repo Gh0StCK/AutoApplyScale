@@ -161,25 +161,24 @@ class AutoApplyScaleOperator(bpy.types.Operator):
             selected_objects = {o: o.select_get() for o in context.view_layer.objects}
             active_object = view_layer.objects.active
             
-            # Сначала снимаем выделение со всех объектов
-            for o in context.view_layer.objects:
-                o.select_set(False)
-            
-            # Выбираем только текущий объект
-            obj.select_set(True)
-            view_layer.objects.active = obj
-            
-            # Применяем только масштаб
-            bpy.ops.object.transform_apply(
-                location=False,
-                rotation=False,
-                scale=True
-            )
-            
-            # Восстанавливаем прежнее выделение
-            for o, was_selected in selected_objects.items():
-                o.select_set(was_selected)
-            view_layer.objects.active = active_object
+            try:
+                for o in context.view_layer.objects:
+                    o.select_set(False)
+
+                obj.select_set(True)
+                view_layer.objects.active = obj
+                bpy.ops.object.transform_apply(
+                    location=False,
+                    rotation=False,
+                    scale=True
+                )
+            finally:
+                for o, was_selected in selected_objects.items():
+                    if self._is_object_valid(o):
+                        o.select_set(was_selected)
+                if active_object is None or self._is_object_valid(active_object):
+                    view_layer.objects.active = active_object
+
         except Exception as e:
             self.report({'ERROR'}, f"Ошибка применения масштаба: {str(e)}")
 

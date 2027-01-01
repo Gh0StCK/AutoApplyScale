@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "auto_apply_scale"
+version = "1.6.2"
+name = "Auto Apply Scale"
+tagline = "Apply scale after confirming an object transformation"
+maintainer = "Gh0StCK"
+type = "add-on"
+website = "https://github.com/Gh0StCK/AutoApplyScale"
+blender_version_min = "4.3.2"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[build]
+paths_exclude_pattern = ["/.git/", "/.github/", "/.gitignore", "__pycache__/", "*.pyc", "/*.zip"]
