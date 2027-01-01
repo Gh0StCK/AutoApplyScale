@@ -1,6 +1,6 @@
 schema_version = "1.0.0"
 id = "auto_apply_scale"
-version = "1.6.2"
+version = "1.6.3"
 name = "Auto Apply Scale"
 tagline = "Apply scale after confirming an object transformation"
 maintainer = "Gh0StCK"

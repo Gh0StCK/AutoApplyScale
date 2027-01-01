@@ -7,7 +7,7 @@ bl_info = {
     "blender": (4, 3, 2),
     "category": "Object",
     "author": "Stanislav Kolesnikov",
-    "version": (1, 6, 2),
+    "version": (1, 6, 3),
     "description": "Автоматически применяет масштаб объектов после подтверждения. Работает только в Object Mode.",
     "location": "View 3D > Sidebar > FastTools",
 }

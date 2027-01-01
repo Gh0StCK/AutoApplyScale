@@ -268,4 +268,4 @@ class AutoApplyScaleOperator(bpy.types.Operator):
             get_transform_key.cache_clear()
         except Exception:
             pass
-        return {'CANCELLED'}
+        return None

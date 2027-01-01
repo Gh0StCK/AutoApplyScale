@@ -27,7 +27,7 @@ Update 11.04.2026
 
 -Minor fixes to the logic.
 
-## Installation from source (1.6.2)
+## Installation from source (1.6.3)
 
 Use Blender 4.3.2 or newer for the extension package. From the repository root, build the ZIP with `blender --command extension build`. The archive must contain `blender_manifest.toml` and `__init__.py` at its root. Choose **Install from Disk** in Blender's preferences. Disable the legacy copy before enabling the extension.
 
